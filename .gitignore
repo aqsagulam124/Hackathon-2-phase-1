@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-cache/
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+*.log
+.env
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
